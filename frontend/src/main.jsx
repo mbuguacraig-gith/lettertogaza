@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './style.css';
 
-const API = '/api';
+const API = `${import.meta.env.VITE_API_URL || ''}/api`;
 const BATCH_SIZE = 17;
 const ANCESTRY_URL = 'https://www.ancestry.com/first-name-meaning/';
 
